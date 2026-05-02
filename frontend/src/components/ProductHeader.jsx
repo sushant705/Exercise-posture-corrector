@@ -2,7 +2,7 @@ export function ProductHeader() {
   return (
     <header className="product-header">
       <div>
-        <p className="eyebrow">AI Physiotherapy Assistant</p>
+        <p className="eyebrow">AI Posture Assistant</p>
         <h1>Posture Coach for live exercise correction.</h1>
         <p className="hero-copy">
           Use live camera feedback during practice or upload a photo for a saved posture check.
